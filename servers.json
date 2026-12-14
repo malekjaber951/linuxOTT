@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "SPIDER",
+    "Url": "https://spider.spisecondtry.skin/iptv/V7/API-V7.php"
+  },
+  {
+    "Name": "CLOUD",
+    "Url": "https://elite.spisecondtry.skin/tcode/V1/API-V1.php"
+  },
+  {
+    "Name": "AROMA",
+    "Url": "http://privetoth.info:2082/iptv/V6/API-V6.php"
+  },
+  {
+    "Name": "ZONE",
+    "Url": "https://zone.modojotolo.xyz/provider"
+  },
+  {
+    "Name": "BRAVO",
+    "Url": "https://bravosetting.modojotolo.xyz/bravo/pro/v1"
+  },
+  {
+    "Name": "ELITE",
+    "Url": "https://elitesetting.modojotolo.xyz/elite/pro/v1"
+  },
+  {
+    "Name": "SPORT",
+    "Url": "https://power.spisecondtry.skin/tcode/V1/API-V1.php"
+  },
+  {
+    "Name": "FLIX",
+    "Url": "https://flixsetting.modojotolo.xyz/flix/pro/v1"
+  },
+  {
+    "Name": "IPFOX",
+    "Url": "https://power.spisecondtry.skin/ipfox-v7/GET.php"
+  },
+  {
+    "Name": "TURBO",
+    "Url": "https://turbo.spisecondtry.skin/iptvkn9585/V6/Turbo.php"
+  },
+  {
+    "Name": "MYHD",
+    "Url": "https://myhd.spisecondtry.skin/iptvkn9585/V6/MyHD.php"
+  }
+]
