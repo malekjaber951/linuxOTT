@@ -50,5 +50,9 @@
   {
     "Name": "MONDIAL",
     "Url": "https://power.spisecondtry.skin/mondial/v1.php"
+  },
+  {
+    "Name": "POWER",
+    "Url": "https://power.spisecondtry.skin/tcode/V1/API-V1.php"
   }
 ]
